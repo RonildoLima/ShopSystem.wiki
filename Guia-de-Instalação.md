@@ -23,7 +23,7 @@ Para obter o código-fonte do projeto, execute o seguinte comando no terminal:
 
 Acesse seu servidor MySQL e crie um banco de dados para o projeto, pode usar o seguinte comando SQL:
 
-`CREATE DATABASE shop_system;`
+`CREATE DATABASE shop-v3;`
 
 
 # 4. Configuração do application.properties
